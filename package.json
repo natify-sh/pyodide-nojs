@@ -7,6 +7,6 @@
     "pyodide": "315.0.0-alpha.2"
   },
   "devDependencies": {
-    "binaryen": "132.0.0"
+    "binaryen": "134.0.0"
   }
 }
